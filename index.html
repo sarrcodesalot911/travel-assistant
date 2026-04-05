@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width", initial-scale="1.0" />
+        <title>Travel Assistant</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="app">
+            <header class="hero">
+                <div class="hero-content">
+                    <p class="eyebrow">AI Travel Assistant</p>
+                    <h1>Where to next?</h1>
+                    <p class="subtitle">Enter a destination and we'll find the best places to visit and stay</p>
+                    <div class="search-card">
+                        <div class="field">
+                            <label for="dest-input">Destination</label>
+                            <input type="text" id="dest-input" placeholder="e.g. Tokyo, Morocco, Iceland..." />
+                        </div>
+                        <div class="field">
+                            <label for="style-select">Travel Style</label>
+                            <select id="style-select">
+                                <option value="any">Any style</option>
+                                <option value="adventure">Adventure</option>
+                                <option value="luxury">Luxury</option>
+                                <option value="budget">Budget</option>
+                                <option value="cultural">Cultural</option>
+                                <option value="beach">Beach</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="duration-select">Duration</label>
+                            <select id="duration-select">
+                                <option value="weekend">Weekend</option>
+                                <option value="1 week">1 week</option>
+                                <option value="2 weeks" selected>2 weeks</option>
+                                <option value="1 month">1 month</option>
+                            </select>
+                        </div>
+                        <button id="search-btn">Explore</button>
+                    </div>
+                    <div class="chips">
+                        <span class="chip">Japan</span>
+                        <span class="chip">Morocco</span>
+                        <span class="chip">Iceland</span>
+                        <span class="chip">Tanzania</span>
+                        <span class="chip">Colombia</span>
+                        <span class="chip">Greece</span>
+                    </div>
+                </div>
+            </header>
+            <main class="main" id="main-content">
+                <div id="state-empty" class="state-box">
+                    <p class="state-title">Your adventure starts here</p>
+                    <p class="state-sub">Search any destination to get AI-powered recommendations.</p>
+                </div>
+                <div id="state-loading" class="state-box" style="display: none;">
+                    <div class="spinner"></div>
+                    <p class="state-sub">Finding the best of your destination...</p>
+                </div>
+                <div id="state-results" style="display: none;"></div>
+                <div id="state-error" class="state-box" style="display: none;">
+                    <p class="state-sub">Something went wrong. Please try again!!</p>
+                </div>
+            </main>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
